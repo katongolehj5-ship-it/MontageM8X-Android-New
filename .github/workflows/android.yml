@@ -21,7 +21,7 @@ jobs:
           java-version: '17'
 
       - name: Extract Android project
-        run: unzip -q MontageM8X_Android_Fresh_v1.zip -d .
+        run: unzip -q MontageM8X_Android_Fresh_v1_FULLSCREEN.zip -d .
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
